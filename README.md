@@ -13,7 +13,4 @@ A small task tracker built with plain HTML, CSS and JavaScript. Tasks are saved 
 ## Run it
 Open `index.html` in a browser. No install or build step is needed.
 
-## Ideas to extend it
-- Rebuild it in React (components for the form, list and filters) to show your React skills
-- Add drag-and-drop ordering
-- Add a Node.js and Express API so tasks sync between devices
+

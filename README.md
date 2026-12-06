@@ -13,4 +13,3 @@ A small task tracker built with plain HTML, CSS and JavaScript. Tasks are saved 
 ## Run it
 Open `index.html` in a browser. No install or build step is needed.
 
-

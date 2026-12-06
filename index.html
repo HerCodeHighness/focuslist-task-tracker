@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FocusList | Task Tracker</title>
+  <meta name="description" content="A small task tracker with priorities, due dates, filters and saved tasks, built with HTML, CSS and JavaScript.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>FocusList</h1>
+    <p class="sub">Add what you need to do, mark it done, and your list is saved in this browser.</p>
+
+    <form id="task-form" autocomplete="off">
+      <label class="sr-only" for="task-title">Task</label>
+      <input id="task-title" type="text" placeholder="What needs doing?" maxlength="120" required>
+
+      <label class="sr-only" for="task-priority">Priority</label>
+      <select id="task-priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <label class="sr-only" for="task-due">Due date</label>
+      <input id="task-due" type="date">
+
+      <button type="submit">Add task</button>
+      <p id="form-error" class="form-error" role="alert"></p>
+    </form>
+
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Show tasks">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="active" aria-pressed="false">To do</button>
+        <button type="button" data-filter="done" aria-pressed="false">Done</button>
+      </div>
+      <p id="count" aria-live="polite"></p>
+    </div>
+
+    <ul id="task-list" class="tasks"></ul>
+    <p id="empty" class="empty" hidden></p>
+
+    <button type="button" id="clear-done" class="link-btn">Clear completed tasks</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
